@@ -1,0 +1,1 @@
+Parses added TOML key-value rows from git diff stdin for battery telemetry tables, strips adjacent duplicates, and prints sorted CSV rows.
